@@ -1,0 +1,6 @@
+6,Javeria,Data Science,0
+5,Sauda,Artificial Intelligence,0
+4,Farwa,Computer Science,0
+3,Talha,Information Technology,0
+2,Danyal,Software Engineering,0
+1,Basim,Computer Science,0

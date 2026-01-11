@@ -1,0 +1,129 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{graphicx}
+
+% Setup page geometry
+\geometry{
+    a4paper,
+    left=25mm,
+    right=25mm,
+    top=25mm,
+    bottom=25mm,
+}
+
+% Define colors for code listings
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+% Setup code listing style
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2
+}
+\lstset{style=mystyle}
+
+\title{
+    \vspace{2cm}
+    \textbf{\Huge Library Management System} \\
+    \vspace{0.5cm}
+    \large A C++ GUI Application Project
+    \vspace{2cm}
+}
+\author{\textbf{Report By:} \\ [Student Name] \\ [Student ID]}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\newpage
+\tableofcontents
+\newpage
+
+\section{Introduction}
+The \textbf{Library Management System} is a computer program designed to help librarians manage their daily work easily. Instead of writing everything on paper, this system allows them to keep track of books, students, and borrowed items on a computer screen.
+
+We built this project using the \textbf{C++} programming language and used a library called \textbf{Dear ImGui} to make it look modern and beautiful.
+
+\section{Key Features}
+Our system can do the following important tasks:
+\begin{itemize}
+    \item \textbf{Manage Books:} Add new books, remove old ones, and search for any book by its name or ID.
+    \item \textbf{Manage Students:} Register new students and view their details.
+    \item \textbf{Borrow & Return:} Issue books to students and take them back when returned.
+    \item \textbf{Request Queue:} If a book is taken, students can be put in a waiting line (queue).
+    \item \textbf{History:} Keep a record of every transaction (who took what book and when).
+\end{itemize}
+
+\section{Data Structures Used}
+To make the program fast and efficient, we used special computer science structures to store data.
+
+\subsection{1. Binary Search Tree (BST) for Books}
+We used a \textbf{BST} to store the list of books. 
+\begin{itemize}
+    \item \textbf{Why?} A BST organizes data like a tree. It makes searching for a book very fast, much faster than checking a simple list one by one.
+    \item \textbf{Benefit:} Even if we have 1,000 books, finding one takes only a few steps.
+\end{itemize}
+
+\subsection{2. Linked List for Students}
+We used a \textbf{Singly Linked List} to store student records.
+\begin{itemize}
+    \item \textbf{Why?} Students join one by one. A linked list is like a chain that can grow easily without wasting memory.
+    \item \textbf{Benefit:} We can keep adding as many students as we want.
+\end{itemize}
+
+\subsection{3. Queue for Book Requests}
+We used a \textbf{Queue} for the waiting list.
+\begin{itemize}
+    \item \textbf{Why?} A queue works like a real-life line: "First Come, First Served".
+    \item \textbf{Benefit:} The first student who asks for a book gets it first when it becomes available.
+\end{itemize}
+
+\subsection{4. Stack for Transaction History}
+We used a \textbf{Stack} to store history logs.
+\begin{itemize}
+    \item \textbf{Why?} A stack is like a pile of plates: "Last In, First Out".
+    \item \textbf{Benefit:} The most recent transaction is always at the top, so we can easily see what just happened.
+\end{itemize}
+
+\section{User Interface (GUI)}
+We wanted the program to look nice, not boring. We created a \textbf{"Deep Glass" Dark Theme}.
+\begin{itemize}
+    \item \textbf{Dark Mode:} A dark blue-gray background that is easy on the eyes.
+    \item \textbf{Card Layout:} The main menu shows colorful cards with live numbers (Total Books, Total Students).
+    \item \textbf{Clean Text:} We use clear text and buttons so anyone can understand how to use it.
+\end{itemize}
+
+\section{How to Use}
+\begin{enumerate}
+    \item \textbf{Start:} Run the program. You will see the Dashboard.
+    \item \textbf{Add a Book:} Click "Book Catalog", then "Add New Book". Type the details and save.
+    \item \textbf{Register Student:} Click "Student Management", then "Add New Student".
+    \item \textbf{Issue Book:} Go to "Borrow/Return". Enter the Student ID and Book ID. The system checks if the book is available.
+    \item \textbf{Check History:} Click "Transaction History" to see all past activities.
+\end{enumerate}
+
+\section{Conclusion}
+This Library Management System is a complete solution for a small library. It combines smart data structures (to make it fast) with a modern design (to make it nice to use). It solves the problem of manual record-keeping effectively.
+
+\end{document}

@@ -1,0 +1,7 @@
+1,Zero-To-One,Peter Theil,000111,1,1
+12,Harry Potter,J K rowling,1000,1,1
+101,The Pragmatic Programmer,Andrew Hunt,978-0201616224,5,5
+102,Clean Code,Robert C. Martin,978-0132350884,8,8
+103,Design Patterns,Erich Gamma,978-0201633610,4,4
+104,C++ Primer,Stanley B. Lippman,978-0321714114,6,6
+105,Introduction to Algorithms,Thomas H. Cormen,978-0262033848,3,3
